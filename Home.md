@@ -1,1 +1,1 @@
-Welcome to the Elementary-Cellular-Automata-Rule-45 wiki!
+Click on the sidebar for a description of each part of our Document Object Model!
